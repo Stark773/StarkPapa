@@ -3,9 +3,10 @@
 # This file is part of AloneXMusic
 # ALONE-CODER
 
+from os import getenv
 from pyrogram import filters, types
 from AloneX import app
-from config import BANNED_USERS, adminlist, lyrical
+
 BOT_TOKEN = getenv("BOT_TOKEN", "")
 MONGO_URL = getenv("MONGO_URL", "")
 SESSION = getenv("SESSION", "")
